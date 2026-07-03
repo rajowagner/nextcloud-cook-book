@@ -11,7 +11,7 @@
 				</NcAppNavigationItem>
 
 				<NcAppNavigationItem :name="t('mdcookbook', 'New recipe')"
-					@click="$router.push({ name: 'new' })">
+					:to="{ name: 'new' }">
 					<template #icon>
 						<Plus :size="20" />
 					</template>
