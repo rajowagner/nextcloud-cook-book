@@ -1,0 +1,59 @@
+@media print {
+	/* Hide the Nextcloud chrome and in-app controls. */
+	#header,
+	#app-navigation,
+	.app-navigation,
+	#app-navigation-vue,
+	.recipe-detail__toolbar,
+	.no-print {
+		display: none !important;
+	}
+
+	#content,
+	#app-content,
+	#app-content-vue,
+	.app-content,
+	#mdcookbook {
+		margin: 0 !important;
+		padding: 0 !important;
+		width: 100% !important;
+	}
+
+	body,
+	#content-vue {
+		background: #fff !important;
+		color: #000 !important;
+	}
+
+	#printable {
+		max-width: 100% !important;
+		font-size: 12pt;
+	}
+
+	#printable .recipe-detail__image {
+		max-height: 8cm;
+	}
+
+	#printable h1 {
+		margin-top: 0;
+	}
+
+	/* Keep ingredients and steps together where possible. */
+	#printable .recipe-detail__columns {
+		display: block;
+	}
+
+	#printable .recipe-detail__ingredients,
+	#printable .recipe-detail__steps {
+		break-inside: avoid;
+	}
+
+	#printable ol li,
+	#printable .ingredient-list__item {
+		break-inside: avoid;
+	}
+
+	@page {
+		margin: 1.5cm;
+	}
+}

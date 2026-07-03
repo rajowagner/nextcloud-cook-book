@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+	<id>mdcookbook</id>
+	<name>Markdown Cookbook</name>
+	<summary>Manage recipes stored as portable Markdown files in your Nextcloud.</summary>
+	<description><![CDATA[
+A self-hosted cookbook for Nextcloud.
+
+Recipes are stored as human-editable **Markdown files with YAML frontmatter** inside your own
+Nextcloud Files, so your data stays portable and you can even edit recipes in the Text app.
+
+Features:
+
+- Create, view, edit and delete recipes with ingredients, steps and a photo
+- Organise recipes with categories and tags, plus full-text search
+- Scale ingredient quantities by the number of servings
+- Clean printable / PDF view
+- Link recipes to each other (variants, sides, sources) with automatic backlinks
+- A phone-first **cooking mode** that walks you through the recipe one step at a time and
+  keeps the screen awake
+	]]></description>
+	<version>0.1.0</version>
+	<licence>agpl</licence>
+	<author mail="rainer_wagner@gmx.de">Rainer Wagner</author>
+	<namespace>MdCookbook</namespace>
+	<category>organization</category>
+	<bugs>https://github.com/rajowagner/nextcloud-cook-book/issues</bugs>
+	<dependencies>
+		<php min-version="8.1" max-version="8.4"/>
+		<nextcloud min-version="30" max-version="32"/>
+	</dependencies>
+	<navigations>
+		<navigation>
+			<name>Cookbook</name>
+			<route>mdcookbook.page.index</route>
+			<icon>app.svg</icon>
+			<order>10</order>
+		</navigation>
+	</navigations>
+</info>
